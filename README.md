@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWdoc3dqMHluOW1vcTk4cDVqanRoeGJhY2d4bXRxNXF5b2RseXJ4eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FM57qpxeflq5Woi0Bj/giphy.gif" width="480" alt="Header GIF" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXN3eXcwdHlnNnB3bmtjMnc4eGlia3ZnNXNsODZsc3o1bzkyMWxoaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NOHzmFYti2A6c/giphy.gif" width="480" alt="Header GIF" />
   <h1>Hi there, I'm Sirikasamkit (Boat) 👋</h1>
   <p>Digital Science and Technology Student | Full-Stack & AI Developer</p>
 </div>
