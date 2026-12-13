@@ -16,7 +16,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,flask,docker,git,mysql" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,flask,docker,git,mysql" />
 </p>
 
 ---
