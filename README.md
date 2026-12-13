@@ -9,7 +9,7 @@
 - 🎓 Studying **Computer Science and Information** at Kasetsart University, Sriracha Campus
 - 💻 Passionate about **Full-Stack Web Development**, **Mobile Apps**, and **AI / Computer Vision**
 - 🌱 Currently building web platforms, backend APIs, and exploring DevOps workflows
-- 📫 Reach me at: **your-email@example.com**
+- 📫 Reach me at: **sirikasmkit@gmail.com**
 
 ---
 
