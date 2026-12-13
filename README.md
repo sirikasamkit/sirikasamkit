@@ -1,12 +1,12 @@
 <div align="center">
   <h1>Hi there, I'm Sirikasamkit (Boat) 👋</h1>
-  <p>Computer Science & Digital Technology Student | Full-Stack & AI Developer</p>
+  <p>Digital Science and Technology Student | Full-Stack & AI Developer</p>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Studying **Computer Science and Information** at Kasetsart University, Sriracha Campus
+- 🎓 Studying **Digital Science and Technology** at Kasetsart University, Sriracha Campus
 - 💻 Passionate about **Full-Stack Web Development**, **Mobile Apps**, and **AI / Computer Vision**
 - 🌱 Currently building web platforms, backend APIs, and exploring DevOps workflows
 - 📫 Reach me at: **sirikasmkit@gmail.com**
