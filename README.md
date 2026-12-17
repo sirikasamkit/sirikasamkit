@@ -1,8 +1,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:7aa2f7&height=135&section=header&text=Sirikasamkit%20(Boat)&fontSize=38&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
-  <br /><br />
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXN3eXcwdHlnNnB3bmtjMnc4eGlia3ZnNXNsODZsc3o1bzkyMWxoaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NOHzmFYti2A6c/giphy.gif" width="360" alt="Header GIF" />
-  <br /><br />
+  <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=7AA2F7&center=true&vCenter=true&width=640&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%26+AI+Developer;Open+for+Co-op+%2F+Internship+Opportunities" alt="Typing SVG" />
   <br /><br />
   <a href="mailto:sirikasmkit@gmail.com">
@@ -39,7 +37,7 @@
 | Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
 | **[NeWGen NewME](https://newgennewme.netlify.app/)** | AI-powered health web app featuring BMI calculation, food calorie image analysis, and personalized workout & nutrition plans | `Node.js` `Express` `Gemini API` |
-| **FitTrack AI** *(In Progress)* | Fitness and workout tracking platform designed to help users organize routines and track progress *(currently in active development)* | `Full-Stack` `AI` `Web` |
+| **FitTrack AI** *(Live • Planned Enhancements)* | Fitness and workout tracking platform deployed and accessible online with further feature expansion planned | `Full-Stack` `AI` `Web` |
 | **KU SRC Smart Traffic Dashboard** | Seminar research project exploring real-time AI traffic analytics using YOLO object detection models | `Python` `YOLO` `Computer Vision` |
 
 ---
@@ -63,10 +61,6 @@
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sirikasamkit&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirikasamkit&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img width="56%" src="https://streak-stats.demolab.com?user=sirikasamkit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <div align="center">
