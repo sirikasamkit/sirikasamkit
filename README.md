@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=160&section=header&text=Sirikasamkit%20(Boat)&fontSize=42&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=155&section=header&text=Sirikasamkit%20(Boat)&fontSize=40&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%7C+AI+%26+Computer+Vision;Building+Clean+APIs%2C+Web+Apps+%26+DevOps+Workflows" alt="Typing SVG" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXN3eXcwdHlnNnB3bmtjMnc4eGlia3ZnNXNsODZsc3o1bzkyMWxoaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NOHzmFYti2A6c/giphy.gif" width="420" alt="Header GIF" />
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=660&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%7C+Mobile+%7C+AI+%26+Computer+Vision;Building+Clean+APIs%2C+Web+Apps+%26+DevOps+Workflows" alt="Typing SVG" />
 
   <!-- Badges -->
   <p>
@@ -19,7 +21,7 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" width="200" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dG1lM2hlMWduenc0b3JoNWo4dGIzbGJod2dqM2oxYjVlNTAyZWs1aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ka07O2sKhUCp5tIjx7/giphy.gif" alt="About Me GIF" />
+<img align="right" width="205" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dG1lM2hlMWduenc0b3JoNWo4dGIzbGJod2dqM2oxYjVlNTAyZWs1aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ka07O2sKhUCp5tIjx7/giphy.gif" alt="About Me GIF" />
 
 - 🎓 Studying **Digital Science and Technology** at Kasetsart University, Sriracha Campus
 - 💻 Passionate about **Full-Stack Web Development**, **Mobile Apps**, and **AI / Computer Vision**
