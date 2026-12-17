@@ -3,7 +3,7 @@
   <br /><br />
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXN3eXcwdHlnNnB3bmtjMnc4eGlia3ZnNXNsODZsc3o1bzkyMWxoaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NOHzmFYti2A6c/giphy.gif" width="370" alt="Header GIF" />
   <br /><br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=7AA2F7&center=true&vCenter=true&width=620&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%7C+Mobile+%7C+AI+%26+Computer+Vision;Building+Clean+APIs%2C+Web+Apps+%26+DevOps+Workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=7AA2F7&center=true&vCenter=true&width=620&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%7C+Mobile+%7C+AI+%26+Computer+Vision;Building+Clean+APIs%2C+Team+Projects+%26+DevOps+Workflows" alt="Typing SVG" />
   <br /><br />
   <a href="mailto:sirikasmkit@gmail.com">
     <img src="https://img.shields.io/badge/Email-sirikasmkit%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -24,6 +24,7 @@
 
 - 🎓 Studying **Digital Science and Technology** at Kasetsart University, Sriracha Campus
 - 💻 Passionate about **Full-Stack Web Development**, **Mobile Apps**, and **AI / Computer Vision**
+- 🤝 Experienced collaborating in **team-based software & AI projects**, turning ideas into working prototypes and Git workflows
 - 🌱 Currently building web platforms, backend APIs, and exploring **DevOps** workflows
 - 📫 Reach me at: **sirikasmkit@gmail.com**
 
@@ -33,11 +34,12 @@
 
 ### 🚀 Featured Projects
 
-| Project | Summary | Tech |
+| Project | Summary & Role / Team Context | Tech |
 | :--- | :--- | :--- |
 | **[NeWGen NewME](https://newgennewme.netlify.app/)** | AI health web app for BMI calculation, food calorie photo analysis, and workout & nutrition plans | `Node.js` `Express` `Gemini API` |
-| **[NOMO-PHOBE](https://nomophobia-6haf.vercel.app/)** | Data mining web app predicting smartphone separation anxiety with WEKA, Neural Networks & CRISP-DM | `WEKA` `Data Mining` `Web` |
+| **FitTrack AI** *(In Progress)* | Fitness and workout tracking application currently in active development | `Full-Stack` `AI` `Web` |
 | **KU SRC Smart Traffic Dashboard** | Seminar research project on real-time AI traffic analytics using YOLO object detection models | `Python` `YOLO` `Computer Vision` |
+| **Smart Factory & SAKURA AI** | Collaborative 6-member student workshop solution for predictive maintenance and worker safety | `Sensors` `AI` `Team Project` |
 
 ---
 
