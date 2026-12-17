@@ -21,9 +21,18 @@
 
 ### 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,flask,docker,git,mysql" alt="Tech Stack" />
-</p>
+<div align="center">
+
+#### 🚀 Frequently Used (Core Stack)
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express" alt="Frequently Used" />
+
+#### 🗄️ Database & AI Backend
+<img src="https://skillicons.dev/icons?i=flask,mysql" alt="Database & Backend" />
+
+#### 🌐 Web Fundamentals & Tools
+<img src="https://skillicons.dev/icons?i=html,css,docker,git" alt="Web Fundamentals & Tools" />
+
+</div>
 
 ---
 
