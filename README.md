@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:7aa2f7&height=135&section=header&text=Hi(👋) I'm Sirikasamkit%20(Boat)&fontSize=38&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:7aa2f7&height=135&section=header&text=Hi%2C%20I%27m%20Sirikasamkit%20%28Boat%29&fontSize=34&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=7AA2F7&center=true&vCenter=true&width=640&lines=Digital+Science+%26+Technology+Student+%40+KU+SRC;Full-Stack+Web+%26+AI+Developer;Open+for+Co-op+%2F+Internship+Opportunities" alt="Typing SVG" />
   <br /><br />
